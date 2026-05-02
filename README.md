@@ -1,18 +1,19 @@
-lms-php-app
-This repository is for my PHP MySQL Library Management System that i have done for a project in college for Web services & Applications
+Project Overview
+The core idea of this project is to replace manual record-keeping with a digital solution that ensures Data Integrity and Efficiency. It features a centralized dashboard for administrators to manage the entire library ecosystem.
 
+Technologies Used
+Backend: PHP (Server-side scripting)
+Database: MySQL (Relational Database Management System)
+Frontend: HTML5, CSS3, Bootstrap Framework, and JavaScript/jQuery
+Database Management: phpMyAdmin
+Security: MD5 Hashing for password encryption
 
-In order to use this project you need to instal LAMP/WAMP and create folder library in htdocs folder so that you can use localhost to test this application. Then you need to add this files to library folder and also you need to create database called library and add sql file in phpmyadmin dashboard..
+Key Features
+Admin Dashboard: Manage categories, authors, and books.
+Student Management: Unique student IDs and secure registration.
+Book Issuance: Track which student borrowed which book using ISBN and BookID relationships.
+Automated Updates: Real-time tracking of return dates and fine calculations.
 
-And also you can check out my project live that i have hosted :
-
-https://aleksandartrifunovic1.000webhostapp.com/
-
-If you want to check out admin panel you need to have following credentials :
-
-username : admin
-password : admin!!123
-
-Of course this credentials only work for admin registrations
-
-
+To access the administrative panel, use the following credentials:
+Username: rahma_yasser
+Password: 123123
